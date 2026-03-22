@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 18px;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-amber-50 text-gray-900 antialiased;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    padding-bottom: 80px;
+  }
+
+  /* Scrollbar nhỏ gọn trên mobile */
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl shadow-md p-4 mb-3;
+  }
+
+  .btn {
+    @apply px-5 py-3 rounded-xl font-bold text-lg transition-all active:scale-95 min-h-[48px] flex items-center justify-center;
+  }
+
+  .btn-primary {
+    @apply btn bg-amber-600 text-white hover:bg-amber-700;
+  }
+
+  .btn-danger {
+    @apply btn bg-red-500 text-white hover:bg-red-600;
+  }
+
+  .btn-outline {
+    @apply btn border-2 border-amber-600 text-amber-700 hover:bg-amber-50;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 text-lg border-2 border-gray-200 rounded-xl focus:border-amber-500 focus:outline-none bg-white min-h-[48px];
+  }
+
+  .label {
+    @apply block text-base font-semibold text-gray-600 mb-1;
+  }
+
+  .price-up {
+    @apply text-green-600;
+  }
+
+  .price-down {
+    @apply text-red-500;
+  }
+}
